@@ -1,0 +1,3 @@
+interface:
+  display_name: "SC-PPT Master"
+  short_description: "结合 PPT Master 生成答辩稿、重建参考页和填充原生模板"
